@@ -29,3 +29,6 @@ CoreIndex is a premium, high-end academic database and research portal designed 
 ```bash
 git clone [https://github.com/shakhera/coreindex.git](https://github.com/shakhera/coreindex.git)
 cd coreindex
+
+### 2. Install dependencies
+npm install
